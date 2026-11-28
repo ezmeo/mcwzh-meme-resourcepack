@@ -1,0 +1,10 @@
+{
+    "name": "version_26.3",
+    "type": "collection",
+    "description": "适用于26.3版本的模块集合",
+    "author": ["梗体中文内容组"],
+    "contains": [
+        "lang_old_realms_strings",
+        "lang_old_strings"
+    ]
+}
