@@ -1,9 +1,9 @@
 {
-  "variants": {
-    "": [
-      {
-        "model": "minecraft:block/fake_omniore"
-      }
-    ]
-  }
+    "variants": {
+        "": [
+            {
+                "model": "minecraft:block/fake_omniore"
+            }
+        ]
+    }
 }

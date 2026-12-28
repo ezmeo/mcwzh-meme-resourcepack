@@ -1,6 +1,6 @@
-const { JavaPackBuilder, ModuleParser } = require('memepack-builder')
-const { writeFileSync, existsSync, mkdirSync, readFileSync } = require('fs')
-const { resolve } = require('path')
+import { JavaPackBuilder, ModuleParser } from 'memepack-builder'
+import { writeFileSync, existsSync, mkdirSync, readFileSync } from 'fs'
+import { resolve } from 'path'
 const PACK_VERSION = '1.9.0.1'
 
 const preset_args = [
